@@ -1,0 +1,8 @@
+target/
+Screenshots/
+test-output/
+*.exe
+.idea/
+*.iml
+*.log
+.vscode/
